@@ -1,0 +1,7 @@
+numpy
+numba
+scikit-image
+opencv-python-headless
+pandas
+matplotlib
+scipy
