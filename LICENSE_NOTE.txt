@@ -1,0 +1,3 @@
+No license has been chosen yet. Before submission, Sumanth/sir should pick
+one and add it as LICENSE (MIT is a common, permissive choice for research
+code). Until then, default copyright applies and others have no reuse rights.

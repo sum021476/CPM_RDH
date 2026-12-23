@@ -1,0 +1,19 @@
+Changes vs the previous GitHub repo (Option A: paper stays, repo fixed)
+1. cpmrd_rdh.py added: exact manuscript encoder (best_embed) that produced
+   the current paper numbers (Barbara 66.12 dB @10k, +5.50 dB mean gain).
+   Old repo cpm_rdh.py was a different implementation (old +5.36 dB numbers);
+   cpm_rdh.py is now a thin wrapper over cpmrd_rdh.py.
+2. comparison/ added: MHM + dual-predictor baselines, driver with repo-
+   relative imports, recorded results_net/gross/summary CSVs.
+3. prepare_images.py: downloads test images, verifies MD5s, builds
+   comparison/images.pkl (previously missing -> crashes).
+4. exp.py: real CLI (smoke/fixed/analyse); no stale result caching.
+5. experiments.py: SSIM via scipy (same formula/defaults), dropping the
+   scikit-image dependency.
+6. README/notebook rewritten: accurate contents, local + Colab steps,
+   verified status; stale Table-7/BOWS-2/not-executed warnings removed;
+   notebook no longer needs Google Drive and does not overwrite .py files.
+7. requirements.txt pinned; unused packages removed; Python 3.10-3.12.
+8. results/ cleaned: no ' (2)' filenames, no empty Figures file; current
+   tables only. .gitignore fixed (data/images.pkl ignored, results tracked).
+9. tests/smoke_test.py added. LICENSE_NOTE.txt: license still to choose.

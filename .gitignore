@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+comparison/images.pkl
+.ipynb_checkpoints/

@@ -1,0 +1,9 @@
+Replace the GitHub repo contents with this package (do not push from here):
+Option 1 (git): clone https://github.com/sum021476/CPM_RDH, delete old files
+(except .git), copy this package's contents in, then:
+  git add -A && git commit -m "Sync repo with manuscript encoder; add SOTA comparison" && git push
+Option 2 (web UI): upload all files/folders via Add file -> Upload files,
+and delete the old results/* (2).* files, results/Figures and
+CPM_RDH_reproduce_cleaned.ipynb manually.
+Do not upload CHANGES.txt / UPLOAD_INSTRUCTIONS.txt / LICENSE_NOTE.txt if you
+prefer a clean repo (keep LICENSE_NOTE until a license is chosen).
